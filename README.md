@@ -48,9 +48,10 @@ As três etapas mostram a evolução de um sistema de caronas em Go.
 
 ## Outros produtos e sistemas
 
+- [**Doacle**](https://doacle.com/) · Site da minha empresa de desenvolvimento web e sistemas sob medida, com portfólio de produtos e serviços de automação e integrações.
 - **SAVPAB** · Ambiente virtual para uma comunidade de RPG, com aulas, provas, banco de questões, correções, notas e relatórios. [Relatórios](sav2.png) · [Gerenciamento de provas](sav3.png) · [Acesso do professor](sav1.png)
-- **PABSystem** · Plataforma web de gestão e interação de uma comunidade online, adaptada às rotinas e regras desse grupo.
-- **[QGHabbo](https://qghabbo.com/)** · Fã-site e fórum do Habbo, desenvolvidos e mantidos com PHP, MySQL e JavaScript.
+- [**PABSystem**](https://pabsystem.com/) · Plataforma web de gestão e interação de uma comunidade online, adaptada às rotinas e regras desse grupo. [Acesso direto ao sistema](https://system.policiapab.com/).
+- **QGHabbo** · Fã-site e fórum do Habbo, desenvolvidos e mantidos com PHP, MySQL e JavaScript. Projeto fora do ar.
 
 ## Mais projetos com código público
 
