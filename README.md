@@ -1,56 +1,48 @@
-# Olá, eu sou o Matheus Rodrigues
+# Matheus Rodrigues
 
-Desenvolvedor full stack, estudante de Engenharia da Computação na UEFS e fundador da [Doacle](https://doacle.com/). Desenvolvo aplicações web, APIs e sistemas sob medida para empresas e comunidades. Na UEFS, atuo em pesquisa aplicada à prospecção mineral com apoio do PIBITI/CNPq.
+Desenvolvedor full stack · APIs e sistemas web · Engenharia da Computação na UEFS  
+Feira de Santana, Bahia, Brasil
+
+Desenvolvo software para operações que precisam organizar dados e automatizar rotinas. Na [Doacle](https://doacle.com/), trabalho em produtos web e sistemas sob medida. Na UEFS, lidero o desenvolvimento do back-end de um projeto de prospecção mineral como bolsista PIBITI/CNPq.
 
 [LinkedIn](https://www.linkedin.com/in/matheusrodrrgues/) · [Doacle](https://doacle.com/) · [Instagram](https://www.instagram.com/matheusrodrrgues/) · [X](https://x.com/matheusrodrrgues) · [Contato](mailto:contato@doacle.com)
 
-## Produtos e sistemas
+---
 
-### Amplya
+## Destaques
 
-SaaS da Doacle para atendimento, vendas e suporte pelo WhatsApp. Reúne catálogo de produtos, configuração de assistente com IA e acompanhamento de conversas em um painel. Desenvolvi a arquitetura e trabalhei nas integrações e na automação do fluxo de atendimento com Next.js e PostgreSQL.
+- **ERP de RH em produção.** Desenvolvi o Taurus RH, utilizado por mais de cinco clientes, com rotinas de departamento pessoal e permissões por perfil.
+- **Pesquisa aplicada à prospecção mineral.** No PIBITI/CNPq, lidero o back-end e trabalho na integração de modelos de aprendizado de máquina ao sistema de mapeamento de terras raras.
+- **APIs e sistemas distribuídos.** A jrEstoqueAPI tem testes de concorrência para movimentações de estoque. O VaiJunto evoluiu de um servidor central para uma rede de empresas independentes.
 
-[Conhecer a Amplya](https://useamplya.com/) · [Dashboard](amplya1%20%281%29.png) · [Catálogo](amplya2.png) · [Configuração de IA](amplya3.png) · [Perfil do negócio](amplya4.png)
+## Projetos em destaque
 
-### Taurus RH
+| Projeto | O que resolve | Como foi construído |
+| --- | --- | --- |
+| [Amplya](https://useamplya.com/) | Reúne atendimento, suporte e vendas pelo WhatsApp, com catálogo e assistente de IA configurável. | Arquitetura de SaaS e integrações para qualificação e acompanhamento de leads com Next.js e PostgreSQL. [Dashboard](amplya1%20%281%29.png) · [Catálogo](amplya2.png) · [Configuração de IA](amplya3.png) · [Perfil do negócio](amplya4.png) |
+| Taurus RH | Centraliza folha, ponto, escalas, férias e documentos de RH e Departamento Pessoal. | PHP, MySQL e JavaScript, com autenticação e controle de acesso para gestores, RH e funcionários. [Painel](rh_system1.png) · [Login](rh_system.png) |
+| [Prospecta 4.0](https://github.com/matheusrodrrgues/prospecta) | Reúne site, blog, administração e visualização geoespacial para apoiar a pesquisa mineral. | APIs, dashboard geoespacial, dados no PostGIS e pipeline automatizada no Google Earth Engine. |
+| [jrEstoqueAPI](https://github.com/matheusrodrrgues/projeto-ecompjr) | Gerencia catálogo, fornecedores e entradas e saídas de estoque. | Python, FastAPI e PostgreSQL, com JWT, documentação Swagger, testes automatizados e controle de concorrência. |
+| [VaiJunto 3](https://github.com/matheusrodrrgues/vaijunto3) | Reserva em uma operação itinerários de carona que passam por várias empresas. | Sistema distribuído em Go com registro replicado de identidades, créditos, embarques, repasses e reputação. |
 
-ERP de Recursos Humanos e Departamento Pessoal que centraliza cadastro de funcionários, folha, ponto, escalas, férias e documentos. Desenvolvido com PHP, MySQL e JavaScript, com autenticação e permissões por perfil para separar o acesso de gestores, equipe de RH e funcionários.
+## Outros produtos e sistemas
 
-[Painel de funcionários](rh_system1.png) · [Tela de login](rh_system.png)
+- **SAVPAB** · Ambiente virtual para uma comunidade de RPG, com aulas, provas, banco de questões, correções, notas e relatórios. [Relatórios](sav2.png) · [Gerenciamento de provas](sav3.png) · [Acesso do professor](sav1.png)
+- **PABSystem** · Plataforma web de gestão e interação de uma comunidade online, adaptada às rotinas e regras desse grupo.
+- **[QGHabbo](https://qghabbo.com/)** · Fã-site e fórum do Habbo, desenvolvidos e mantidos com PHP, MySQL e JavaScript.
 
-### SAVPAB
+## Mais projetos com código público
 
-Ambiente virtual de aprendizagem criado para uma comunidade de RPG. Professores montam provas a partir de um banco de questões, registram correções e acompanham notas e relatórios de desempenho. A plataforma tem áreas para alunos, professores e administradores.
-
-[Relatórios](sav2.png) · [Gerenciamento de provas](sav3.png) · [Acesso do professor](sav1.png)
-
-### PABSystem
-
-Plataforma web para organizar a gestão e a interação de uma comunidade online. O projeto aplica desenvolvimento sob medida às rotinas e regras da comunidade.
-
-### QGHabbo
-
-Fã-site e comunidade online do Habbo, com site e fórum. O projeto usa PHP, MySQL e JavaScript e serviu para desenvolver e manter uma aplicação web própria em produção. [Conhecer o projeto](https://qghabbo.com/)
-
-## Projetos com código público
-
-### Back-end, pesquisa e sistemas distribuídos
+<details>
+<summary>Ver 16 outros projetos, protótipos e estudos</summary>
 
 | Projeto | O que faz |
 | --- | --- |
-| [Prospecta 4.0](https://github.com/matheusrodrrgues/prospecta) | Plataforma da pesquisa mineral com site, blog, painel administrativo e dashboard geoespacial. Integra APIs, dados no PostGIS e uma pipeline automatizada com Google Earth Engine. |
-| [jrEstoqueAPI](https://github.com/matheusrodrrgues/projeto-ecompjr) | API REST para produtos, categorias, fornecedores e movimentações de estoque. Usei Python, FastAPI e PostgreSQL, com autenticação JWT, testes automatizados e controle de concorrência nas movimentações. |
 | [VaiJunto](https://github.com/matheusrodrrgues/vaijunto) | Sistema de caronas com servidor central em Go e clientes de terminal. Usa TCP e mensagens JSON para publicar caronas e reservar itinerários diretos ou com conexão. |
 | [VaiJunto 2](https://github.com/matheusrodrrgues/vaijunto2) | Distribui as reservas entre empresas independentes, com TCP para os clientes e APIs REST entre empresas. Inclui recuperação após falhas e um simulador de carga. |
-| [VaiJunto 3](https://github.com/matheusrodrrgues/vaijunto3) | Evolui o sistema para reservar itinerários de várias empresas em uma operação e replica um registro de identidades, créditos, embarques, repasses e reputação. |
 | [Assistente de orçamento](https://github.com/matheusrodrrgues/finish-project-dio) | Aplicação em Java e Spring Boot para registrar despesas, consultar categorias e resumir o orçamento. A integração opcional com Spring AI permite interagir por áudio. |
 | [API de pagamentos](https://github.com/matheusrodrrgues/projeto-dio) | Simula pagamentos por Pix, cartão e boleto com Java e Spring Boot. Exercita padrões de projeto e separa os dados de entrada e saída com DTOs. |
 | [Coprocessador ELM](https://github.com/matheusrodrrgues/CoprocessELM) | Trabalho em grupo de Sistemas Digitais na UEFS. Implementa em Verilog um coprocessador para uma rede do tipo Extreme Learning Machine. |
-
-### Aplicações, protótipos e estudos
-
-| Projeto | O que faz |
-| --- | --- |
 | [PATASoftware](https://github.com/matheusrodrrgues/patasoftware) | Sistema acadêmico para cadastrar e organizar animais, tutores e setores responsáveis, com arquitetura MVC e persistência em JSON. |
 | [Escolinha Raio de Sol](https://github.com/matheusrodrrgues/SoftwareSchool.com) | Sistema de gestão escolar desenvolvido na disciplina MI – Algoritmos e Programação II da UEFS. |
 | [CLAgender](https://github.com/matheusrodrrgues/CLAgender) | Protótipo de agenda para explorar a modelagem e a organização de informações de agendamento. |
@@ -63,10 +55,12 @@ Fã-site e comunidade online do Habbo, com site e fórum. O projeto usa PHP, MyS
 | [Estruturas de Dados](https://github.com/matheusrodrrgues/estruturadedados) | Materiais e exercícios da disciplina de Estrutura de Dados, com exemplos em C e C++. |
 | [Estudos de Java](https://github.com/matheusrodrrgues/java) | Coleção de materiais, testes e exercícios de Java do terceiro semestre de Engenharia da Computação. |
 
+</details>
+
 ## Tecnologias
 
 - **Back-end e dados:** Python, FastAPI, PHP, Node.js, Java, Spring Boot, Go, PostgreSQL, PostGIS e MySQL.
 - **Front-end:** JavaScript, TypeScript, React, Next.js, HTML e CSS.
 - **Ferramentas e práticas:** Git, Docker, APIs REST, autenticação, controle de permissões e testes automatizados.
 
-Concluí formações do Santander Tech+ e da Ada Tech em Back-end, JavaScript, React e Front-end.
+Formações Santander Tech+ e Ada Tech em Back-end, JavaScript, React e Front-end.
