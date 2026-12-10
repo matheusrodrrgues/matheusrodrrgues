@@ -23,7 +23,28 @@ Desenvolvo software para operações que precisam organizar dados e automatizar 
 | Taurus RH | Centraliza folha, ponto, escalas, férias e documentos de RH e Departamento Pessoal. | PHP, MySQL e JavaScript, com autenticação e controle de acesso para gestores, RH e funcionários. [Painel](rh_system1.png) · [Login](rh_system.png) |
 | [Prospecta 4.0](https://github.com/matheusrodrrgues/prospecta) | Reúne site, blog, administração e visualização geoespacial para apoiar a pesquisa mineral. | APIs, dashboard geoespacial, dados no PostGIS e pipeline automatizada no Google Earth Engine. |
 | [jrEstoqueAPI](https://github.com/matheusrodrrgues/projeto-ecompjr) | Gerencia catálogo, fornecedores e entradas e saídas de estoque. | Python, FastAPI e PostgreSQL, com JWT, documentação Swagger, testes automatizados e controle de concorrência. |
-| [VaiJunto 3](https://github.com/matheusrodrrgues/vaijunto3) | Reserva em uma operação itinerários de carona que passam por várias empresas. | Sistema distribuído em Go com registro replicado de identidades, créditos, embarques, repasses e reputação. |
+
+## Projetos PBL (MI) · UEFS
+
+### VaiJunto · Sistemas Distribuídos (TEC502)
+
+As três etapas mostram a evolução de um sistema de caronas em Go.
+
+| Etapa | O que foi desenvolvido |
+| --- | --- |
+| [VaiJunto 1](https://github.com/matheusrodrrgues/vaijunto) | Servidor central e clientes de terminal para publicar caronas e reservar viagens diretas ou com conexão. Comunicação por TCP com mensagens JSON. |
+| [VaiJunto 2](https://github.com/matheusrodrrgues/vaijunto2) | Empresas independentes cooperam para reservar viagens com vários trechos. O sistema usa TCP com os clientes e REST entre empresas, com recuperação após falhas e simulador de carga. |
+| [VaiJunto 3](https://github.com/matheusrodrrgues/vaijunto3) | A reserva de um itinerário entre empresas acontece em uma única operação. O sistema replica o registro de identidades, créditos, embarques, repasses e reputação. |
+
+### Outros projetos de MI
+
+| Projeto | O que foi desenvolvido |
+| --- | --- |
+| [PATASoftware](https://github.com/matheusrodrrgues/patasoftware) | Sistema em Java para gerenciar animais, tutores e setores responsáveis, com arquitetura MVC e persistência em JSON. |
+| [Escolinha Raio de Sol](https://github.com/matheusrodrrgues/SoftwareSchool.com) | Sistema de gestão escolar desenvolvido em MI – Algoritmos e Programação II. |
+| [Robocity](https://github.com/matheusrodrrgues/Robocity) | Trabalho em Java desenvolvido como PBL do terceiro semestre de Engenharia da Computação. |
+| [AskMe Quiz](https://github.com/matheusrodrrgues/askme) | Jogo de perguntas e respostas em Python, desenvolvido em MI – Algoritmos. |
+| [TabTetris](https://github.com/matheusrodrrgues/tabtetris) | Jogo de encaixe de blocos em Python, desenvolvido em MI – Algoritmos. |
 
 ## Outros produtos e sistemas
 
@@ -34,23 +55,16 @@ Desenvolvo software para operações que precisam organizar dados e automatizar 
 ## Mais projetos com código público
 
 <details>
-<summary>Ver 16 outros projetos, protótipos e estudos</summary>
+<summary>Ver 9 outros projetos, protótipos e estudos</summary>
 
 | Projeto | O que faz |
 | --- | --- |
-| [VaiJunto](https://github.com/matheusrodrrgues/vaijunto) | Sistema de caronas com servidor central em Go e clientes de terminal. Usa TCP e mensagens JSON para publicar caronas e reservar itinerários diretos ou com conexão. |
-| [VaiJunto 2](https://github.com/matheusrodrrgues/vaijunto2) | Distribui as reservas entre empresas independentes, com TCP para os clientes e APIs REST entre empresas. Inclui recuperação após falhas e um simulador de carga. |
 | [Assistente de orçamento](https://github.com/matheusrodrrgues/finish-project-dio) | Aplicação em Java e Spring Boot para registrar despesas, consultar categorias e resumir o orçamento. A integração opcional com Spring AI permite interagir por áudio. |
 | [API de pagamentos](https://github.com/matheusrodrrgues/projeto-dio) | Simula pagamentos por Pix, cartão e boleto com Java e Spring Boot. Exercita padrões de projeto e separa os dados de entrada e saída com DTOs. |
 | [Coprocessador ELM](https://github.com/matheusrodrrgues/CoprocessELM) | Trabalho em grupo de Sistemas Digitais na UEFS. Implementa em Verilog um coprocessador para uma rede do tipo Extreme Learning Machine. |
-| [PATASoftware](https://github.com/matheusrodrrgues/patasoftware) | Sistema acadêmico para cadastrar e organizar animais, tutores e setores responsáveis, com arquitetura MVC e persistência em JSON. |
-| [Escolinha Raio de Sol](https://github.com/matheusrodrrgues/SoftwareSchool.com) | Sistema de gestão escolar desenvolvido na disciplina MI – Algoritmos e Programação II da UEFS. |
 | [CLAgender](https://github.com/matheusrodrrgues/CLAgender) | Protótipo de agenda para explorar a modelagem e a organização de informações de agendamento. |
 | [Plataforma Médica](https://github.com/matheusrodrrgues/PlataformaMedica) | Landing page responsiva para apresentar o trabalho de uma médica e apoiar sua presença profissional na web. |
 | [Imobiliária Project](https://github.com/matheusrodrrgues/imobiliariaproject) | Aplicação para cadastrar e consultar imóveis, gerenciar perfis e visualizar dados em gráficos. |
-| [Robocity](https://github.com/matheusrodrrgues/Robocity) | Projeto acadêmico em Java desenvolvido como PBL do terceiro semestre de Engenharia da Computação. |
-| [AskMe Quiz](https://github.com/matheusrodrrgues/askme) | Jogo de perguntas e respostas em Python desenvolvido na disciplina de Algoritmos da UEFS. |
-| [TabTetris](https://github.com/matheusrodrrgues/tabtetris) | Implementação acadêmica em Python do jogo de encaixe de blocos, feita para a disciplina de Algoritmos. |
 | [Maratona Ranking](https://github.com/matheusrodrrgues/maratonaranking) | Exercício acadêmico em Python sobre classificação de participantes de uma maratona. |
 | [Estruturas de Dados](https://github.com/matheusrodrrgues/estruturadedados) | Materiais e exercícios da disciplina de Estrutura de Dados, com exemplos em C e C++. |
 | [Estudos de Java](https://github.com/matheusrodrrgues/java) | Coleção de materiais, testes e exercícios de Java do terceiro semestre de Engenharia da Computação. |
